@@ -1,0 +1,167 @@
+EQUIPMENT WARRANTY AGREEMENT
+
+Agreement No.: WA-2024-1137
+Effective Date: June 1, 2024
+
+BETWEEN:
+WindTech Corp ("Manufacturer")
+1500 Innovation Drive, Boulder, CO 80301
+
+AND:
+NextEra Equipment Holdings LLC ("Purchaser")
+700 Universe Boulevard, Juno Beach, FL 33408
+
+RECITALS
+
+WHEREAS, Purchaser has purchased from Manufacturer a set of wind turbine generators and associated equipment (the "Equipment") pursuant to that certain Equipment Purchase Agreement dated January 15, 2024 (the "Purchase Agreement"); and
+
+WHEREAS, Manufacturer agrees to provide warranty coverage for the Equipment as set forth herein;
+
+NOW, THEREFORE, the Parties agree as follows:
+
+ARTICLE 1 - DEFINITIONS
+
+Section 1.1 - Equipment: One hundred (100) WindTech WT-4500 wind turbine generators, each with a nameplate capacity of 4.5 MW, including towers, nacelles, blades, gearboxes, generators, converters, and all associated control systems.
+
+Section 1.2 - Defect: Any failure of the Equipment or any component thereof to conform to the specifications set forth in the Purchase Agreement or to perform in accordance with the Performance Guarantee set forth in Article 4, due to defective materials, design, or workmanship.
+
+Section 1.3 - Warranty Period: The period commencing on the Effective Date and ending five (5) years thereafter, on May 31, 2029, unless extended pursuant to Section 2.2.
+
+Section 1.4 - Availability: The percentage of time during a given period that a turbine is capable of generating electricity, calculated as: (Total Hours - Downtime Hours) / Total Hours x 100%.
+
+Section 1.5 - Efficiency: The ratio of actual energy output to theoretical energy output based on the measured wind resource, expressed as a percentage.
+
+ARTICLE 2 - WARRANTY COVERAGE
+
+Section 2.1 - Basic Warranty: Manufacturer warrants that the Equipment shall be free from Defects in materials, design, and workmanship for a period of five (5) years from the Effective Date (the "Warranty Period"). This warranty covers both parts and labor for all repairs and replacements.
+
+Section 2.2 - Extended Warranty Option: Purchaser may elect to extend the Warranty Period for an additional five (5) years (the "Extended Warranty Period") by providing written notice to Manufacturer no later than twelve (12) months prior to the expiration of the initial Warranty Period and paying the applicable extended warranty fee as set forth in Exhibit C.
+
+Section 2.3 - Scope of Coverage: The warranty covers:
+(a) All mechanical components, including gearboxes, bearings, shafts, and yaw systems;
+(b) All electrical components, including generators, converters, transformers, and control systems;
+(c) Blades, including structural integrity and aerodynamic performance;
+(d) Towers, including structural integrity and corrosion protection;
+(e) Foundation bolts and connection hardware;
+(f) Software and firmware for turbine control and monitoring systems.
+
+Section 2.4 - Exclusions: The warranty does not cover:
+(a) Normal wear and tear;
+(b) Damage caused by Force Majeure events (as defined in Article 7);
+(c) Damage caused by Purchaser's failure to operate or maintain the Equipment in accordance with Manufacturer's guidelines;
+(d) Damage caused by third-party modifications not approved by Manufacturer;
+(e) Consumable items, including lubricants, filters, and brake pads.
+
+ARTICLE 3 - WARRANTY CLAIMS AND SERVICE
+
+Section 3.1 - Claim Notification: Purchaser shall notify Manufacturer of any Defect within ninety (90) days of discovering or reasonably should have discovered such Defect (the "Claim Window"). Notification shall be in writing and shall include:
+(a) Identification of the affected turbine(s) by serial number;
+(b) Description of the Defect and symptoms;
+(c) Date of discovery;
+(d) Supporting data, including SCADA logs and maintenance records.
+
+Section 3.2 - Response Time: Upon receipt of a valid warranty claim, Manufacturer shall:
+(a) Acknowledge receipt within two (2) business days;
+(b) Dispatch a service team to the site within five (5) business days for non-emergency repairs;
+(c) Dispatch a service team within twenty-four (24) hours for emergency repairs (defined as conditions posing safety risks or resulting in complete turbine shutdown).
+
+Section 3.3 - Repair or Replacement: Manufacturer shall, at its option, repair or replace any defective component at no cost to Purchaser, including:
+(a) Cost of replacement parts;
+(b) Cost of labor for removal, installation, and testing;
+(c) Cost of crane services and heavy equipment;
+(d) Reasonable transportation costs for parts and personnel.
+
+Section 3.4 - Repair Timeline: Manufacturer shall complete non-emergency repairs within thirty (30) days of claim acknowledgment. Emergency repairs shall be completed within seventy-two (72) hours of service team arrival.
+
+Section 3.5 - Failure to Repair: If Manufacturer fails to complete repairs within the timelines specified in Section 3.4, Purchaser may engage a third-party contractor to perform the repairs, and Manufacturer shall reimburse Purchaser for the reasonable cost thereof within thirty (30) days of receipt of an invoice.
+
+ARTICLE 4 - PERFORMANCE GUARANTEE
+
+Section 4.1 - Efficiency Guarantee: Manufacturer guarantees that each turbine shall achieve an Efficiency of at least ninety-five percent (95%) when measured against the power curve provided in the Purchase Agreement (the "Efficiency Guarantee").
+
+Section 4.2 - Measurement: Efficiency shall be measured using site-specific wind data collected by calibrated meteorological equipment and compared to the warranted power curve using the IEC 61400-12-1 standard methodology.
+
+Section 4.3 - Performance Testing: Performance testing shall be conducted annually during the Warranty Period. Each test shall consist of a minimum of 2,000 hours of valid data collection.
+
+Section 4.4 - Underperformance Remedies: If any turbine fails to achieve the Efficiency Guarantee for a period of ninety (90) consecutive days:
+(a) Manufacturer shall, at its sole cost, diagnose and remedy the cause of underperformance within sixty (60) days;
+(b) If Manufacturer is unable to remedy the underperformance within the sixty (60) day period, Manufacturer shall replace the affected turbine or its major components (as applicable) at no cost to Purchaser;
+(c) The replacement value for a complete turbine unit, including installation, is guaranteed not to exceed Five Hundred Thousand Dollars ($500,000.00) per turbine.
+
+Section 4.5 - Fleet Performance: If the average Efficiency of the entire fleet of 100 turbines falls below ninety-three percent (93%) for any twelve (12) month period, Manufacturer shall pay Purchaser liquidated damages equal to the difference between actual revenue and the revenue that would have been generated at 95% Efficiency, based on the actual energy prices during the measurement period.
+
+Section 4.6 - Availability Guarantee: Manufacturer guarantees a minimum turbine Availability of ninety-seven percent (97%) for each turbine, calculated on an annual basis. Scheduled maintenance periods (not to exceed 120 hours per year per turbine) shall be excluded from the Availability calculation.
+
+Section 4.7 - Availability Penalties: For each percentage point that a turbine's annual Availability falls below 97%, Manufacturer shall pay Purchaser liquidated damages of Twenty-Five Thousand Dollars ($25,000.00) per turbine per percentage point.
+
+ARTICLE 5 - SPARE PARTS
+
+Section 5.1 - Spare Parts Inventory: Manufacturer shall maintain a regional spare parts inventory at a facility within 500 miles of Purchaser's wind farm locations, sufficient to support warranty service obligations.
+
+Section 5.2 - Parts Availability: Manufacturer guarantees availability of critical spare parts (gearboxes, generators, blades, and converters) within seventy-two (72) hours of a warranty claim.
+
+Section 5.3 - Spare Parts Supply Period: Manufacturer shall make spare parts available for purchase by Purchaser for a period of twenty (20) years following the Effective Date, at prices not to exceed the prices set forth in the Purchase Agreement, adjusted annually by CPI-U.
+
+ARTICLE 6 - TRAINING AND DOCUMENTATION
+
+Section 6.1 - Training: Manufacturer shall provide comprehensive training to Purchaser's operations and maintenance personnel, including:
+(a) Initial training: Five (5) days of classroom and hands-on training for up to twenty (20) technicians;
+(b) Annual refresher training: Two (2) days of training for up to ten (10) technicians;
+(c) Specialized training for major component replacements as needed.
+
+Section 6.2 - Documentation: Manufacturer shall provide complete technical documentation, including:
+(a) Operations and maintenance manuals;
+(b) Electrical schematics and diagrams;
+(c) Software documentation and source code escrow;
+(d) Troubleshooting guides;
+(e) Parts catalogs with ordering information.
+
+ARTICLE 7 - FORCE MAJEURE
+
+Section 7.1 - Definition: Force Majeure means any event beyond the reasonable control of the affected Party, including natural disasters, extreme weather events (wind speeds exceeding the turbine's survival rating of 70 m/s), acts of war or terrorism, and governmental actions.
+
+Section 7.2 - Notice: The affected Party shall provide notice of a Force Majeure event within seventy-two (72) hours of its occurrence.
+
+Section 7.3 - Effect: Neither Party shall be liable for failure to perform its obligations under this Agreement to the extent such failure is caused by a Force Majeure event.
+
+ARTICLE 8 - LIMITATION OF LIABILITY
+
+Section 8.1 - Cap: Manufacturer's total aggregate liability under this Agreement shall not exceed the total purchase price of the Equipment as set forth in the Purchase Agreement.
+
+Section 8.2 - Consequential Damages: Except as specifically provided in Sections 4.5 and 4.7, Manufacturer shall not be liable for consequential, incidental, or punitive damages.
+
+Section 8.3 - Sole Remedy: The remedies set forth in this Agreement shall be Purchaser's sole and exclusive remedies for Defects in the Equipment during the Warranty Period.
+
+ARTICLE 9 - DISPUTE RESOLUTION
+
+Section 9.1 - Escalation: Any dispute shall first be escalated to senior management of both Parties for resolution within thirty (30) days.
+
+Section 9.2 - Mediation: If not resolved through escalation, disputes shall be submitted to mediation under the rules of the American Arbitration Association.
+
+Section 9.3 - Arbitration: If mediation is unsuccessful within sixty (60) days, disputes shall be submitted to binding arbitration in Denver, Colorado.
+
+ARTICLE 10 - GOVERNING LAW
+
+Section 10.1 - This Agreement shall be governed by the laws of the State of Colorado.
+
+ARTICLE 11 - MISCELLANEOUS
+
+Section 11.1 - Entire Agreement: This Agreement, together with the Purchase Agreement and all exhibits, constitutes the entire agreement between the Parties with respect to the warranty of the Equipment.
+
+Section 11.2 - Amendments: This Agreement may be amended only by written instrument signed by both Parties.
+
+Section 11.3 - Assignment: Neither Party may assign this Agreement without the prior written consent of the other Party, except to an affiliate.
+
+IN WITNESS WHEREOF, the Parties have executed this Agreement as of the date first written above.
+
+WindTech Corp
+By: ____________________________
+Name: David A. Kessler
+Title: Vice President, After-Sales Services
+Date: June 1, 2024
+
+NextEra Equipment Holdings LLC
+By: ____________________________
+Name: Amanda C. Park
+Title: Senior Director, Equipment Procurement
+Date: June 1, 2024
